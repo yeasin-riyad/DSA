@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        ".env*": "dotenv",
+        "iostream": "cpp",
+        "random": "cpp",
+        "deque": "cpp",
+        "string": "cpp",
+        "vector": "cpp",
+        "ostream": "cpp"
+    }
+}
